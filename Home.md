@@ -14,4 +14,4 @@
 所有 Windows 10 ARM64 的铺路工作都从 RX-130 工程机泄露的 WP8.1 和 Win10mARM64 固件开始，目前驱动最完美的就是 RX-130 了。不过RX-130 目前处于有价无市的状态，而且如果你不是大佬也玩不来，所以就忽略 RX-130 好了，把仅存的 RX-130 留给有需要的人。
 #### Acer Liquid Jade Primo
 这个手机搭载高通骁龙808处理器，3GB运行内存和32GB储存，未在中国大陆发售，而且驱动也不太完善，这里就不细说了。
-### 关于这些机型的驱动程序完善程度的详细信息，可以参阅[这个页面](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Status)
+#### 关于这些机型的驱动程序完善程度的详细信息，可以参阅[这个页面](https://github.com/WOA-Project/MSM8994-8992-NT-ARM64-Drivers/wiki/Status)
